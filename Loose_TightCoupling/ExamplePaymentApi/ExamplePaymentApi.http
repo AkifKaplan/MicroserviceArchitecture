@@ -7,4 +7,5 @@ Accept: application/json
 
 POST {{ExamplePaymentApi_HostAddress}}/CreatePayment
 Accept: application/json
+Body: {{amount}}
 ###
