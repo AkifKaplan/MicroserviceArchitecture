@@ -1,0 +1,10 @@
+@ExamplePaymentApi_HostAddress = http://localhost:5102
+
+GET {{ExamplePaymentApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{ExamplePaymentApi_HostAddress}}/CreatePayment
+Accept: application/json
+###

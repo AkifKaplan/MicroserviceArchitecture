@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Loose_TightCoupling/">
+    <Project Path="Loose_TightCoupling/Example.Business/Example.Business.csproj" />
+    <Project Path="Loose_TightCoupling/ExampleApi/ExampleApi.csproj" />
+    <Project Path="Loose_TightCoupling/ExamplePaymentApi/ExamplePaymentApi.csproj" />
+  </Folder>
+</Solution>
