@@ -1,0 +1,6 @@
+@BoundendContext_HostAddress = http://localhost:5213
+
+GET {{BoundendContext_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
